@@ -8,9 +8,7 @@ Upload file lokal langsung ke GitHub tanpa `git clone` dan tanpa install Git.
 
 ### 📌 Tentang
 
-**Git Puller** adalah aplikasi GUI Windows berbasis Python dan CustomTkinter untuk mengunggah file dari laptop langsung ke repository GitHub publik maupun private lewat **GitHub Contents API**. Tidak perlu `git clone`, tidak perlu setup SSH, dan tidak perlu install Git.
-
-Tampilannya memakai gaya **Windows 11 Dark** yang minimalis dengan titlebar gelap, sudut membulat via `dwmapi`, log berfont `Consolas`, serta animasi hover dan klik halus di setiap tombol.
+**Git Puller** adalah aplikasi GUI Windows berbasis Python dan CustomTkinter untuk mengunggah file dari laptop langsung ke repository GitHub publik maupun private (Opsional jika repo mu private) lewat **GitHub Contents API**. tidak perlu setup SSH, dan tidak perlu install Git.
 
 ### ✨ Fitur Utama
 
@@ -56,9 +54,7 @@ python git_puller.py
 
 ### 📌 About
 
-**Git Puller** is a lightweight Windows GUI app built with Python and CustomTkinter for uploading local files directly to public or private GitHub repositories via the **GitHub Contents API** — no `git clone`, no SSH setup, and no Git installation needed.
-
-It features a minimal **Windows 11 Dark** look with a native dark titlebar, rounded corners via `dwmapi`, a `Consolas` monospace log box, and subtle hover and press button animations.
+**Git Puller** is a lightweight Windows GUI app built with Python and CustomTkinter for uploading local files directly to public or private GitHub repositories (Optional when your repo is private) via the **GitHub Contents API** — no SSH setup, and no Git installation needed.
 
 ### ✨ Key Features
 

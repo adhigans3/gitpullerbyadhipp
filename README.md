@@ -1,7 +1,6 @@
 # ⚡ Git Puller Portable
 
 Upload file lokal langsung ke GitHub tanpa `git clone` dan tanpa install Git.
-*Upload local files straight to GitHub — no `git clone`, no Git installation required.*
 
 ---
 
@@ -105,4 +104,4 @@ python git_puller.py
 
 - 🔐 **Keamanan / Security:** Jangan pernah membagikan atau mengunggah Personal Access Token ke repository publik.
 - 🧱 **Tech Stack:** Python 3, CustomTkinter, GitHub REST & Contents API.
-- 👤 **Author:** Adhipratama Jayawastu — [GitHub @adhigans3](https://github.com/adhigans3) · [Instagram @adhipp](https://instagram.com/adhipp)
+- 👤 **Author:** Adhipratama Jayawastu — [GitHub @adhigans3](https://github.com/adhigans3) · [Instagram @adhipp](https://instagram.com/jyawastu.jpeg)
